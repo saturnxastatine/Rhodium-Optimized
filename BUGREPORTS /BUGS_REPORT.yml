@@ -1,1 +1,56 @@
+name: Bug Report
+description: Report a crash, lag spike, or mod conflict in Rhodium Optimized
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: mc-version
+    attributes:
+      label: Minecraft Version
+      description: Which version of Rhodium Optimized are you playing?
+      options:
+        - 1.21.1 (Fabric)
+        - 1.21.4 (Fabric)
+        - 1.21.10 (Fabric)
+        - 1.21.11 (Fabric)
+    validations:
+      required: true
 
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher Used
+      options:
+        - Modrinth App
+        - Prism Launcher
+        - ATLauncher
+        - MultiMC
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Issue
+      description: What happened, and how can it be reproduced?
+      placeholder: Tell me what happened...
+    validations:
+      required: true
+
+  - type: input
+    id: logs
+    attributes:
+      label: Log or Crash Report Link
+      description: Upload your latest.log or crash report to https://mclo.gs and paste the link below.
+      placeholder: https://mclo.gs...
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-Report Checklist
+      options:
+        - label: I have not added extra mods to the modpack.
+          required: true
+        - label: I am using the latest version of Rhodium Optimized.
+          required: true
